@@ -1,0 +1,1070 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fave Bliss | Luxury Hair Artistry · Lagos</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            gold: '#C9A96E',
+            'gold-light': '#E8D5B0',
+            cream: '#FAF7F2',
+            dark: '#1A1410',
+          },
+          fontFamily: {
+            cormorant: ['Cormorant Garamond', 'serif'],
+            dm: ['DM Sans', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+    @keyframes slide {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(300%); }
+}
+
+.animate-slide {
+  animation: slide 2.5s ease-in-out infinite;
+  </style>
+  <style>
+    
+    html { scroll-behavior: smooth; }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    /* Mobile menu */
+    #mobile-menu { display: none; }
+    #mobile-menu.open { display: flex; }
+
+    /* Date input color fix */
+    input[type="date"]::-webkit-calendar-picker-indicator { filter: invert(0.5); }
+
+    /* Select arrow */
+    select { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23C9A96E' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 1rem center; }
+
+    /* Scrollbar */
+    ::-webkit-scrollbar { width: 4px; }
+    ::-webkit-scrollbar-track { background: #1A1410; }
+    ::-webkit-scrollbar-thumb { background: #C9A96E; border-radius: 2px; }
+  </style>
+</head>
+
+<body class="bg-dark text-cream font-dm overflow-x-hidden ">
+   <!-- PREMIUM LUXE LOADER -->
+<div id="loader" class="fixed inset-0 bg-black flex  justify-center z-[9999] py-20">
+
+  <div class="text-center py-20">
+
+    <!-- Logo -->
+     <div class="py-20">
+    <h1 class="text-gray-300 text-4xl tracking-[0.4em] font-light mb-6 ">
+      FAVE'S<span class="text-yellow-600">HAIRS</span>
+    </h1>
+
+    <!-- Animated Gold Bar -->
+    <div class="w-48 h-[2px] bg-gray-800 overflow-hidden mx-auto relative">
+      <div class="absolute top-0 left-0 h-full w-1/2 bg-yellow-600 animate-slide"></div>
+    </div>
+  </div>
+
+  </div>
+
+</div>
+
+  
+
+    
+<!-- ===================== NAVBAR ===================== -->
+<nav class="fixed top-0 left-0 right-0 z-50 bg-dark/90 backdrop-blur-md border-b border-gold/10">
+  <div class="flex items-center justify-between px-6 md:px-16 py-5">
+
+    <!-- Logo -->
+    <a href="#" class="font-cormorant text-xl md:text-2xl font-light tracking-widest text-gold no-underline">
+      Fave <span class="italic text-cream">Bliss</span>
+    </a>
+
+    <!-- Desktop Nav -->
+    <ul class="hidden md:flex gap-10 list-none">
+      <li><a href="#services" class="nav-link text-xs tracking-widest uppercase text-gold-light opacity-70 hover:opacity-100 hover:text-gold transition-all no-underline">Services</a></li>
+      <li><a href="#gallery" class="nav-link text-xs tracking-widest uppercase text-gold-light opacity-70 hover:opacity-100 hover:text-gold transition-all no-underline">Gallery</a></li>
+      <li><a href="#about" class="nav-link text-xs tracking-widest uppercase text-gold-light opacity-70 hover:opacity-100 hover:text-gold transition-all no-underline">About</a></li>
+      <li><a href="#testimonials" class="nav-link text-xs tracking-widest uppercase text-gold-light opacity-70 hover:opacity-100 hover:text-gold transition-all no-underline">Reviews</a></li>
+      <li><a href="#contact" class="nav-link text-xs tracking-widest uppercase text-gold-light opacity-70 hover:opacity-100 hover:text-gold transition-all no-underline">Contact</a></li>
+    </ul>
+
+    <!-- Desktop CTA -->
+    <a href="#contact" class="hidden md:block text-xs tracking-widest uppercase px-7 py-3 border border-gold text-gold hover:bg-gold hover:text-dark transition-all duration-300 no-underline">
+      Book Now
+    </a>
+
+    <!-- Mobile Hamburger -->
+    <button onclick="toggleMenu()" class="md:hidden flex flex-col gap-1.5 bg-transparent border-none cursor-pointer p-1">
+      <span class="block w-6 h-px bg-gold transition-all duration-300" id="bar1"></span>
+      <span class="block w-6 h-px bg-gold transition-all duration-300" id="bar2"></span>
+      <span class="block w-4 h-px bg-gold transition-all duration-300" id="bar3"></span>
+    </button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="flex-col gap-0 border-t border-gold/10 bg-dark/95 backdrop-blur-md">
+    <a href="#services" onclick="toggleMenu()" class="block px-6 py-4 text-xs tracking-widest uppercase text-gold-light border-b border-gold/8 hover:text-gold hover:bg-gold/5 transition-all no-underline">Services</a>
+    <a href="#gallery" onclick="toggleMenu()" class="block px-6 py-4 text-xs tracking-widest uppercase text-gold-light border-b border-gold/8 hover:text-gold hover:bg-gold/5 transition-all no-underline">Gallery</a>
+    <a href="#about" onclick="toggleMenu()" class="block px-6 py-4 text-xs tracking-widest uppercase text-gold-light border-b border-gold/8 hover:text-gold hover:bg-gold/5 transition-all no-underline">About</a>
+    <a href="#testimonials" onclick="toggleMenu()" class="block px-6 py-4 text-xs tracking-widest uppercase text-gold-light border-b border-gold/8 hover:text-gold hover:bg-gold/5 transition-all no-underline">Reviews</a>
+    <a href="#contact" onclick="toggleMenu()" class="block px-6 py-4 text-xs tracking-widest uppercase text-gold-light border-b border-gold/8 hover:text-gold hover:bg-gold/5 transition-all no-underline">Contact</a>
+    <div class="p-6">
+      <a href="#contact" onclick="toggleMenu()" class="block text-center text-xs tracking-widest uppercase px-7 py-3 border border-gold text-gold hover:bg-gold hover:text-dark transition-all duration-300 no-underline">
+        Book Now
+      </a>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ===================== HERO SECTION ===================== -->
+<section class="min-h-screen grid grid-cols-1 md:grid-cols-2 overflow-hidden pt-20 md:pt-0">
+
+  <!-- LEFT: Text -->
+  <div class="flex flex-col justify-center px-6 md:px-16 py-16 md:pt-32 md:pb-16">
+
+    <div class="flex items-center gap-3 mb-6 md:mb-8 reveal">
+      <span class="block w-8 h-px bg-gold"></span>
+      <span class="text-xs tracking-widest uppercase text-gold">Luxury Hair Artistry</span>
+    </div>
+
+    <h1 class="font-cormorant font-light text-5xl md:text-7xl leading-tight tracking-tight mb-5 md:mb-6 reveal">
+      Where Your<br>
+      Hair Finds Its<br>
+      <em class="text-gold italic font-light">Bliss.</em>
+    </h1>
+
+    <p class="text-sm md:text-base leading-relaxed text-cream/60 font-light max-w-sm mb-10 md:mb-12 font-dm reveal">
+      Premium hair styling crafted with intention. From bespoke cuts to transformative colour — every visit is a ritual designed for you.
+    </p>
+
+    <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-8 reveal">
+      <a href="#contact" class="text-xs tracking-widest uppercase px-8 py-4 bg-gold text-dark font-medium hover:bg-gold-light transition-all duration-300 no-underline">
+        Book an Appointment
+      </a>
+      <a href="#services" class="text-xs tracking-wide text-cream/60 hover:text-cream transition-colors underline underline-offset-4 font-dm no-underline border-b border-cream/30 hover:border-cream pb-0.5">
+        View Services
+      </a>
+    </div>
+
+    <div class="flex gap-8 md:gap-12 mt-14 md:mt-20 pt-8 md:pt-10 border-t border-gold/20 reveal">
+      <div>
+        <div class="font-cormorant text-3xl md:text-4xl font-light text-gold">8+</div>
+        <div class="text-[10px] md:text-xs tracking-widest uppercase text-cream/40 mt-1">Years of Craft</div>
+      </div>
+      <div>
+        <div class="font-cormorant text-3xl md:text-4xl font-light text-gold">500+</div>
+        <div class="text-[10px] md:text-xs tracking-widest uppercase text-cream/40 mt-1">Happy Clients</div>
+      </div>
+      <div>
+        <div class="font-cormorant text-3xl md:text-4xl font-light text-gold">100%</div>
+        <div class="text-[10px] md:text-xs tracking-widest uppercase text-cream/40 mt-1">Passion Driven</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT: Visual -->
+  <div class="relative overflow-hidden h-72 md:h-auto">
+    <div class="absolute inset-0" style="background: linear-gradient(135deg, #2a1f14 0%, #1A1410 50%, #0f0c09 100%);"></div>
+    <div class="absolute inset-0" style="background: radial-gradient(ellipse at 60% 40%, rgba(201,169,110,0.12), transparent 65%);"></div>
+
+    <div class="absolute top-8 left-8 md:top-12 md:left-12 w-8 md:w-10 h-8 md:h-10 border-t border-l border-gold/30"></div>
+    <div class="absolute bottom-8 right-8 md:bottom-12 md:right-12 w-8 md:w-10 h-8 md:h-10 border-b border-r border-gold/30"></div>
+
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-48 md:w-80 h-64 md:h-[460px] border border-gold/20">
+      <div class="absolute inset-3 border border-gold/10"></div>
+    </div>
+
+    <!-- 👇 REPLACE WITH <img src="fave-photo.jpg" class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-40 md:w-64 h-56 md:h-96 object-cover"> -->
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-40 md:w-64 h-56 md:h-96 flex flex-col items-center justify-center gap-3 border border-gold/15" style="background: linear-gradient(160deg, rgba(201,169,110,0.15), rgba(212,160,160,0.1));">
+      <div class="w-12 md:w-16 h-12 md:h-16 rounded-full bg-gold/20 border border-gold/30 flex items-center justify-center">
+        <svg class="w-6 md:w-8 h-6 md:h-8 opacity-60" fill="none" stroke="#C9A96E" stroke-width="1.2" viewBox="0 0 24 24">
+          <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+          <circle cx="12" cy="7" r="4"/>
+        </svg>
+      </div>
+      <p class="text-[10px] tracking-widest uppercase text-center" style="color: rgba(201,169,110,0.5);"><img src="IMG_0669.PNG" class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-40 md:w-64 h-56 md:h-96 object-cover"></p>
+    </div>
+
+    <!-- Badges — hidden on smallest screens -->
+    <div class="hidden sm:flex absolute top-[18%] right-[6%] border border-gold/25 px-4 py-3 items-center gap-3 bg-dark">
+      <span class="w-2 h-2 rounded-full bg-gold flex-shrink-0"></span>
+      <div>
+        <div class="text-xs tracking-wide text-gold-light">Now Accepting Bookings</div>
+        <div class="text-[10px] text-cream/40 mt-0.5">Limited slots this month</div>
+      </div>
+    </div>
+
+    <div class="hidden sm:flex absolute bottom-[18%] left-[4%] border border-gold/25 px-4 py-3 items-center gap-3 bg-dark">
+      <span class="w-2 h-2 rounded-full flex-shrink-0" style="background: #D4A0A0;"></span>
+      <div>
+        <div class="text-xs tracking-wide text-gold-light">Fave's Hair</div>
+        <div class="text-[10px] text-cream/40 mt-0.5">Lagos · By Appointment</div>
+      </div>
+    </div>
+
+    <div class="hidden md:block absolute right-8 top-1/2 -translate-y-1/2 rotate-90 text-[10px] tracking-[0.3em] uppercase whitespace-nowrap origin-center" style="color: rgba(201,169,110,0.3);">
+      Fave Bliss Studio &mdash; Est. 2024
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== SERVICES & PRICING ===================== -->
+<section id="services" class="bg-cream py-20 md:py-28 px-6 md:px-16">
+
+  <div class="text-center mb-14 md:mb-20 reveal">
+    <div class="flex items-center justify-center gap-3 mb-6">
+      <span class="block w-8 h-px bg-gold"></span>
+      <span class="text-xs tracking-widest uppercase text-gold">What We Offer</span>
+      <span class="block w-8 h-px bg-gold"></span>
+    </div>
+    <h2 class="font-cormorant font-light text-4xl md:text-6xl text-dark leading-tight tracking-tight">
+      Services Crafted<br>
+      <em class="italic text-gold">For You</em>
+    </h2>
+    <p class="text-sm md:text-base text-dark/50 font-light max-w-md mx-auto mt-5 font-dm leading-relaxed">
+      Every service is a bespoke experience — tailored to your hair type, lifestyle, and vision.
+    </p>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 max-w-6xl mx-auto">
+
+    <!-- Card 1 -->
+    <div class="group bg-white border border-dark/8 p-7 md:p-8 hover:border-gold/60 hover:shadow-lg transition-all duration-500 reveal">
+      <div class="w-12 h-12 rounded-full bg-gold/10 border border-gold/25 flex items-center justify-center mb-6 group-hover:bg-gold/20 transition-colors duration-300">
+        <svg class="w-5 h-5" fill="none" stroke="#C9A96E" stroke-width="1.4" viewBox="0 0 24 24">
+          <path d="M6 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM6 9v12M18 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 15v6M9 4.5 21 18"/>
+        </svg>
+      </div>
+      <h3 class="font-cormorant text-2xl font-light text-dark mb-2">Cuts & Styling</h3>
+      <p class="text-sm text-dark/50 font-dm font-light leading-relaxed mb-8">
+        Precision cuts and blowouts tailored to your face shape, texture, and personal style.
+      </p>
+      <div class="border-t border-dark/8 pt-6 space-y-3">
+        <div class="flex justify-between items-center">
+          <span class="text-xs tracking-wide text-dark/60 font-dm uppercase">Wash & Cut</span>
+          <span class="font-cormorant text-lg text-gold">₦8,000</span>
+        </div>
+        <div class="flex justify-between items-center">
+          <span class="text-xs tracking-wide text-dark/60 font-dm uppercase">Blowout</span>
+          <span class="font-cormorant text-lg text-gold">₦6,500</span>
+        </div>
+        <div class="flex justify-between items-center">
+          <span class="text-xs tracking-wide text-dark/60 font-dm uppercase">Style & Set</span>
+          <span class="font-cormorant text-lg text-gold">₦5,000</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2: Featured -->
+    <div class="group bg-dark border-2 border-gold/40 p-7 md:p-8 hover:border-gold transition-all duration-500 relative reveal">
+      <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-gold text-dark text-[10px] tracking-widest uppercase px-4 py-1 font-dm font-medium whitespace-nowrap">
+        Most Popular
+      </div>
+      <div class="w-12 h-12 rounded-full bg-gold/20 border border-gold/40 flex items-center justify-center mb-6 group-hover:bg-gold/30 transition-colors duration-300">
+        <svg class="w-5 h-5" fill="none" stroke="#C9A96E" stroke-width="1.4" viewBox="0 0 24 24">
+          <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2z"/>
+          <path d="M12 8v8M8 12h8"/>
+        </svg>
+      </div>
+      <h3 class="font-cormorant text-2xl font-light text-cream mb-2">Braids & Naturals</h3>
+      <p class="text-sm text-cream/50 font-dm font-light leading-relaxed mb-8">
+        Knotless braids, twists, locs, and protective styles that celebrate your natural beauty.
+      </p>
+      <div class="border-t border-gold/20 pt-6 space-y-3">
+        <div class="flex justify-between items-center">
+          <span class="text-xs tracking-wide text-cream/50 font-dm uppercase">Knotless Braids</span>
+          <span class="font-cormorant text-lg text-gold">₦25,000</span>
+        </div>
+        <div class="flex justify-between items-center">
+          <span class="text-xs tracking-wide text-cream/50 font-dm uppercase">Box Braids</span>
+          <span class="font-cormorant text-lg text-gold">₦20,000</span>
+        </div>
+        <div class="flex justify-between items-center">
+          <span class="text-xs tracking-wide text-cream/50 font-dm uppercase">Passion Twists</span>
+          <span class="font-cormorant text-lg text-gold">₦18,000</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="group bg-white border border-dark/8 p-7 md:p-8 hover:border-gold/60 hover:shadow-lg transition-all duration-500 reveal">
+      <div class="w-12 h-12 rounded-full bg-gold/10 border border-gold/25 flex items-center justify-center mb-6 group-hover:bg-gold/20 transition-colors duration-300">
+        <svg class="w-5 h-5" fill="none" stroke="#C9A96E" stroke-width="1.4" viewBox="0 0 24 24">
+          <path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-2.5-5.5S13 6 12 2c0 0-7 6-7 13a7 7 0 0 0 7 7z"/>
+        </svg>
+      </div>
+      <h3 class="font-cormorant text-2xl font-light text-dark mb-2">Colour & Treatment</h3>
+      <p class="text-sm text-dark/50 font-dm font-light leading-relaxed mb-8">
+        From subtle highlights to bold transformations — plus deep conditioning and repair treatments.
+      </p>
+      <div class="border-t border-dark/8 pt-6 space-y-3">
+        <div class="flex justify-between items-center">
+          <span class="text-xs tracking-wide text-dark/60 font-dm uppercase">Full Colour</span>
+          <span class="font-cormorant text-lg text-gold">₦35,000</span>
+        </div>
+        <div class="flex justify-between items-center">
+          <span class="text-xs tracking-wide text-dark/60 font-dm uppercase">Highlights</span>
+          <span class="font-cormorant text-lg text-gold">₦28,000</span>
+        </div>
+        <div class="flex justify-between items-center">
+          <span class="text-xs tracking-wide text-dark/60 font-dm uppercase">Deep Condition</span>
+          <span class="font-cormorant text-lg text-gold">₦7,000</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="text-center mt-12 md:mt-16 reveal">
+    <p class="text-xs tracking-widest uppercase text-dark/35 font-dm mb-6">
+      All prices are starting rates · Final quote given at consultation
+    </p>
+    <a href="#contact" class="inline-block text-xs tracking-widest uppercase px-10 py-4 bg-dark text-cream font-dm font-medium hover:bg-gold hover:text-dark transition-all duration-300 no-underline">
+      Book a Consultation
+    </a>
+  </div>
+</section>
+
+
+<!-- ===================== GALLERY SECTION ===================== -->
+<section id="gallery" class="bg-dark py-20 md:py-28 px-6 md:px-16">
+
+  <div class="text-center mb-14 md:mb-20 reveal">
+    <div class="flex items-center justify-center gap-3 mb-6">
+      <span class="block w-8 h-px bg-gold"></span>
+      <span class="text-xs tracking-widest uppercase text-gold">Portfolio</span>
+      <span class="block w-8 h-px bg-gold"></span>
+    </div>
+    <h2 class="font-cormorant font-light text-4xl md:text-6xl text-cream leading-tight tracking-tight">
+      The Work Speaks<br>
+      <em class="italic text-gold">For Itself</em>
+    </h2>
+    <p class="text-sm md:text-base text-cream/40 font-light max-w-md mx-auto mt-5 font-dm leading-relaxed">
+      A glimpse into transformations crafted at Fave Bliss — each style a story, each client a masterpiece.
+    </p>
+  </div>
+
+  <!-- Filter Tabs -->
+  <div class="flex items-center justify-center flex-wrap gap-2 mb-10 md:mb-14 reveal">
+    <button onclick="filterGallery('all', this)" class="filter-btn active-filter text-xs tracking-widest uppercase px-5 py-2.5 border border-gold bg-gold text-dark font-dm transition-all duration-300 cursor-pointer">All Work</button>
+    <button onclick="filterGallery('braids', this)" class="filter-btn text-xs tracking-widest uppercase px-5 py-2.5 border border-gold/30 text-gold/60 bg-transparent font-dm hover:border-gold hover:text-gold transition-all duration-300 cursor-pointer">Braids</button>
+    <button onclick="filterGallery('colour', this)" class="filter-btn text-xs tracking-widest uppercase px-5 py-2.5 border border-gold/30 text-gold/60 bg-transparent font-dm hover:border-gold hover:text-gold transition-all duration-300 cursor-pointer">Colour</button>
+    <button onclick="filterGallery('styling', this)" class="filter-btn text-xs tracking-widest uppercase px-5 py-2.5 border border-gold/30 text-gold/60 bg-transparent font-dm hover:border-gold hover:text-gold transition-all duration-300 cursor-pointer">Styling</button>
+  </div>
+
+  <!-- Desktop Grid -->
+  <div id="gallery-grid" class="hidden md:grid grid-cols-4 gap-4 max-w-6xl mx-auto">
+
+    <div data-category="braids" class="gallery-item col-span-1 row-span-2 group relative overflow-hidden cursor-pointer" style="height:520px;">
+      <div class="w-full h-full flex flex-col items-center justify-center" style="background:linear-gradient(160deg,#2a1f14,#3d2b1a);">
+        <div class="w-10 rounded-full bg-gold/20 border border-gold/30 flex items-center justify-center mb-3"><svg class="w-5 h-5 opacity-50" fill="none" stroke="#C9A96E" stroke-width="1.2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>
+        <p class="text-[10px] tracking-widest uppercase text-gold/40"><img src="k2.png" alt=""></p>
+      </div>
+      <div class="absolute inset-0 bg-dark/70 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center gap-2">
+        <span class="text-xs tracking-widest uppercase text-gold border border-gold/50 px-4 py-1.5">Braids</span>
+        <span class="font-cormorant text-xl text-cream italic">Knotless Braids</span>
+      </div>
+    </div>
+
+    <div data-category="colour" class="gallery-item col-span-2 group relative overflow-hidden cursor-pointer" style="height:250px;">
+      <div class="w-full h-full flex flex-col items-center justify-center" style="background:linear-gradient(135deg,#1f1510,#2e1d14);">
+        <div class="w-10 h-10 rounded-full bg-gold/20 border border-gold/30 flex items-center justify-center mb-3"><svg class="w-5 h-5 opacity-50" fill="none" stroke="#C9A96E" stroke-width="1.2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>
+        <p class="text-[10px] tracking-widest uppercase text-gold/40"> <img src="b1.png" alt=""></p>
+      </div>
+      <div class="absolute inset-0 bg-dark/70 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center gap-2">
+        <span class="text-xs tracking-widest uppercase text-gold border border-gold/50 px-4 py-1.5">Colour</span>
+        <span class="font-cormorant text-xl text-cream italic">Full Balayage</span>
+      </div>
+    </div>
+
+    <div data-category="styling" class="gallery-item col-span-1 group relative overflow-hidden cursor-pointer" style="height:250px;">
+      <div class="w-full h-full flex flex-col items-center justify-center" style="background:linear-gradient(160deg,#251a10,#1a1410);">
+        <div class="w-10 h-10 rounded-full bg-gold/20 border border-gold/30 flex items-center justify-center mb-3"><svg class="w-5 h-5 opacity-50" fill="none" stroke="#C9A96E" stroke-width="1.2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>
+        <p class="text-[10px] tracking-widest uppercase text-gold/40"><img src="sk.png" alt=""></p>
+      </div>
+      <div class="absolute inset-0 bg-dark/70 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center gap-2">
+        <span class="text-xs tracking-widest uppercase text-gold border border-gold/50 px-4 py-1.5">Styling</span>
+        <span class="font-cormorant text-xl text-cream italic">Sleek Blowout</span>
+      </div>
+    </div>
+
+    <div data-category="braids" class="gallery-item col-span-1 group relative overflow-hidden cursor-pointer" style="height:250px;">
+      <div class="w-full h-full flex flex-col items-center justify-center" style="background:linear-gradient(160deg,#2a1f14,#1a1410);">
+        <div class="w-10 h-10 rounded-full bg-gold/20 border border-gold/30 flex items-center justify-center mb-3"><svg class="w-5 h-5 opacity-50" fill="none" stroke="#C9A96E" stroke-width="1.2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>
+        <p class="text-[10px] tracking-widest uppercase text-gold/40"><img src="ps.png" alt=""></p>
+      </div>
+      <div class="absolute inset-0 bg-dark/70 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center gap-2">
+        <span class="text-xs tracking-widest uppercase text-gold border border-gold/50 px-4 py-1.5">Braids</span>
+        <span class="font-cormorant text-xl text-cream italic">Passion Twists</span>
+      </div>
+    </div>
+
+    <div data-category="styling" class="gallery-item col-span-2 group relative overflow-hidden cursor-pointer" style="height:250px;">
+      <div class="w-full h-full flex flex-col items-center justify-center" style="background:linear-gradient(135deg,#1a1410,#2e2010);">
+        <div class="w-10 h-10 rounded-full bg-gold/20 border border-gold/30 flex items-center justify-center mb-3"><svg class="w-5 h-5 opacity-50" fill="none" stroke="#C9A96E" stroke-width="1.2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>
+        <p class="text-[10px] tracking-widest uppercase text-gold/40"><img src="bd.png" alt=""></p>
+      </div>
+      <div class="absolute inset-0 bg-dark/70 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center gap-2">
+        <span class="text-xs tracking-widest uppercase text-gold border border-gold/50 px-4 py-1.5">Styling</span>
+        <span class="font-cormorant text-xl text-cream italic">Bridal Updo</span>
+      </div>
+    </div>
+
+    <div data-category="colour" class="gallery-item col-span-1 group relative overflow-hidden cursor-pointer" style="height:250px;">
+      <div class="w-full h-full flex flex-col items-center justify-center" style="background:linear-gradient(160deg,#1f1510,#2a1a10);">
+        <div class="w-10 h-10 rounded-full bg-gold/20 border border-gold/30 flex items-center justify-center mb-3"><svg class="w-5 h-5 opacity-50" fill="none" stroke="#C9A96E" stroke-width="1.2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>
+        <p class="text-[10px] tracking-widest uppercase text-gold/40"><img src="hn.png" alt=""></p>
+      </div>
+      <div class="absolute inset-0 bg-dark/70 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center gap-2">
+        <span class="text-xs tracking-widest uppercase text-gold border border-gold/50 px-4 py-1.5">Colour</span>
+        <span class="font-cormorant text-xl text-cream italic">Honey Highlights</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Grid -->
+  <div class="grid md:hidden grid-cols-2 gap-3 max-w-6xl mx-auto">
+    <div class="group relative overflow-hidden cursor-pointer" style="height:180px; background:linear-gradient(160deg,#2a1f14,#3d2b1a);"><img src="hn.png" alt="">
+      <div class="w-full h-full flex flex-col items-center justify-center gap-2">
+        <div class="w-8 h-8 rounded-full bg-gold/20 border border-gold/30 flex items-center justify-center"><svg class="w-4 h-4 opacity-50" fill="none" stroke="#C9A96E" stroke-width="1.2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>
+        <p class="text-[9px] tracking-widest uppercase text-gold/40">Knotless Braids</p>
+      </div>
+    </div>
+    <div class="group relative overflow-hidden cursor-pointer" style="height:180px; background:linear-gradient(135deg,#1f1510,#2e1d14);"><img src="balaya.jpg" alt="">
+      <div class="w-full h-full flex flex-col items-center justify-center gap-2">
+        <div class="w-8 h-8 rounded-full bg-gold/20 border border-gold/30 flex items-center justify-center"><svg class="w-4 h-4 opacity-50" fill="none" stroke="#C9A96E" stroke-width="1.2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>
+        <p class="text-[9px] tracking-widest uppercase text-gold/40">Full Balayage</p>
+      </div>
+    </div>
+    <div class="group relative overflow-hidden cursor-pointer" style="height:180px; background:linear-gradient(160deg,#251a10,#1a1410);"><img src="knot.jpg" alt="">
+      <div class="w-full h-full flex flex-col items-center justify-center gap-2">
+        <div class="w-8 h-8 rounded-full bg-gold/20 border border-gold/30 flex items-center justify-center"><svg class="w-4 h-4 opacity-50" fill="none" stroke="#C9A96E" stroke-width="1.2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>
+        <p class="text-[9px] tracking-widest uppercase text-gold/40">Sleek Blowout</p>
+      </div>
+    </div>
+    <div class="group relative overflow-hidden cursor-pointer" style="height:180px; background:linear-gradient(135deg,#1a1410,#2e2010);"><img src="kk.png" alt="">
+      <div class="w-full h-full flex flex-col items-center justify-center gap-2">
+        <div class="w-8 h-8 rounded-full bg-gold/20 border border-gold/30 flex items-center justify-center"><svg class="w-4 h-4 opacity-50" fill="none" stroke="#C9A96E" stroke-width="1.2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>
+        <p class="text-[9px] tracking-widest uppercase text-gold/40">Bridal Updo</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="text-center mt-12 md:mt-16 reveal">
+    <p class="text-xs tracking-widest uppercase text-cream/25 font-dm mb-6">Follow @faveshair for daily inspiration</p>
+    <button class="text-xs tracking-widest uppercase px-10 py-4 border border-gold text-gold bg-transparent hover:bg-gold hover:text-dark transition-all duration-300 cursor-pointer font-dm">
+      View Full Portfolio
+    </button>
+  </div>
+</section>
+
+
+<!-- ===================== ABOUT SECTION ===================== -->
+<section id="about" class="bg-cream py-20 md:py-28 overflow-hidden">
+  <div class="max-w-6xl mx-auto px-6 md:px-16 grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20 items-center">
+
+    <!-- Image Side -->
+    <div class="relative reveal">
+      <div class="absolute -top-4 -left-4 md:-top-6 md:-left-6 w-full h-full border border-gold/25"></div>
+      <!-- 👇 Replace with your image -->
+      <div class="relative z-10 w-full flex flex-col items-center justify-center bg-white border border-dark/8" style="height:400px; md:height:600px;">
+        <div class="w-16 md:w-20 h-16 md:h-20 rounded-full bg-gold/10 border border-gold/25 flex items-center justify-center mb-4">
+          <svg class="w-7 md:w-9 h-7 md:h-9 opacity-40" fill="none" stroke="#C9A96E" stroke-width="1.2" viewBox="0 0 24 24">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+          </svg>
+        </div>
+        <p class="text-xs tracking-widest uppercase text-gold/40 font-dm"><img src="IMG_0667.PNG" alt=""></p>
+      </div>
+      <div class="absolute -bottom-6 -right-6 z-20 bg-dark border border-gold/25 px-5 py-4 w-44 md:w-56">
+        <div class="font-cormorant text-3xl md:text-4xl font-light text-gold leading-none mb-1">8+</div>
+        <div class="text-xs tracking-widest uppercase text-cream/50 font-dm">Years Experience</div>
+        <div class="w-8 h-px bg-gold/40 my-3"></div>
+        <div class="font-cormorant text-3xl md:text-4xl font-light text-gold leading-none mb-1">500+</div>
+        <div class="text-xs tracking-widest uppercase text-cream/50 font-dm">Clients Served</div>
+      </div>
+      <div class="absolute top-4 left-4 w-8 h-8 border-t border-l border-gold/40 z-20"></div>
+    </div>
+
+    <!-- Text Side -->
+    <div class="reveal">
+      <div class="flex items-center gap-3 mb-8">
+        <span class="block w-8 h-px bg-gold"></span>
+        <span class="text-xs tracking-widest uppercase text-gold">Meet the Artist</span>
+      </div>
+      <h2 class="font-cormorant font-light text-4xl md:text-5xl text-dark leading-tight tracking-tight mb-6">
+        Hi, I'm Fave —<br>
+        <em class="italic text-gold">Hair is my art.</em>
+      </h2>
+      <div class="w-12 h-px bg-gold/40 mb-8"></div>
+      <p class="text-sm md:text-base text-dark/60 font-dm font-light leading-relaxed mb-5">
+        With over 8 years of experience in the hair industry, I've built Fave Bliss around one belief — that every woman deserves to feel extraordinary in her own hair. Based in Lagos, I specialise in protective styles, colour, and precision cuts that celebrate your natural beauty.
+      </p>
+      <p class="text-sm md:text-base text-dark/60 font-dm font-light leading-relaxed mb-10">
+        Every client who sits in my chair gets my full attention, creativity, and passion. Whether it's your first visit or your fiftieth, I treat every appointment as a fresh canvas.
+      </p>
+      <div class="grid grid-cols-2 gap-4 mb-10">
+        <div class="flex items-start gap-3">
+          <span class="w-1 h-1 rounded-full bg-gold mt-2 flex-shrink-0"></span>
+          <div>
+            <div class="text-sm font-dm font-medium text-dark">Certified Stylist</div>
+            <div class="text-xs text-dark/45 font-dm mt-0.5">Professionally trained</div>
+          </div>
+        </div>
+        <div class="flex items-start gap-3">
+          <span class="w-1 h-1 rounded-full bg-gold mt-2 flex-shrink-0"></span>
+          <div>
+            <div class="text-sm font-dm font-medium text-dark">Natural Hair Expert</div>
+            <div class="text-xs text-dark/45 font-dm mt-0.5">All textures welcome</div>
+          </div>
+        </div>
+        <div class="flex items-start gap-3">
+          <span class="w-1 h-1 rounded-full bg-gold mt-2 flex-shrink-0"></span>
+          <div>
+            <div class="text-sm font-dm font-medium text-dark">Colour Specialist</div>
+            <div class="text-xs text-dark/45 font-dm mt-0.5">Bold & subtle looks</div>
+          </div>
+        </div>
+        <div class="flex items-start gap-3">
+          <span class="w-1 h-1 rounded-full bg-gold mt-2 flex-shrink-0"></span>
+          <div>
+            <div class="text-sm font-dm font-medium text-dark">Client-First</div>
+            <div class="text-xs text-dark/45 font-dm mt-0.5">Your comfort matters</div>
+          </div>
+        </div>
+      </div>
+      <div class="flex flex-col sm:flex-row items-start sm:items-center gap-6">
+        <a href="#contact" class="text-xs tracking-widest uppercase px-10 py-4 bg-dark text-cream font-dm font-medium hover:bg-gold hover:text-dark transition-all duration-300 no-underline">
+          Book With Fave
+        </a>
+        <div>
+          <div class="font-cormorant text-2xl italic text-dark/60 leading-none">Fave Bliss</div>
+          <div class="text-[10px] tracking-widest uppercase text-dark/35 font-dm mt-1">Founder · Fave's Hair</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quote Strip -->
+  <div class="mt-20 md:mt-28 bg-dark py-14 md:py-16 px-6 md:px-16 text-center relative overflow-hidden reveal">
+    <div class="absolute inset-0" style="background: radial-gradient(ellipse at center, rgba(201,169,110,0.08), transparent 70%);"></div>
+    <div class="relative z-10">
+      <span class="font-cormorant text-4xl md:text-5xl text-gold/30 leading-none">"</span>
+      <p class="font-cormorant text-2xl md:text-3xl font-light italic text-cream max-w-2xl mx-auto -mt-3 leading-relaxed">
+        Good hair isn't luck — it's the result of care, craft, and the right hands.
+      </p>
+      <span class="font-cormorant text-4xl md:text-5xl text-gold/30 leading-none">"</span>
+      <div class="mt-4 text-xs tracking-widest uppercase text-gold/50 font-dm">— Fave, Founder of Fave Bliss</div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== TESTIMONIALS ===================== -->
+<section id="testimonials" class="bg-cream py-20 md:py-28 px-6 md:px-16">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center mb-14 md:mb-20 reveal">
+      <div class="flex items-center justify-center gap-3 mb-6">
+        <span class="block w-8 h-px bg-gold"></span>
+        <span class="text-xs tracking-widest uppercase text-gold">Client Love</span>
+        <span class="block w-8 h-px bg-gold"></span>
+      </div>
+      <h2 class="font-cormorant font-light text-4xl md:text-6xl text-dark leading-tight tracking-tight">
+        What They're<br>
+        <em class="italic text-gold">Saying</em>
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
+
+      <div class="bg-white border border-dark/8 p-7 md:p-8 hover:border-gold/40 hover:shadow-lg transition-all duration-500 reveal">
+        <div class="flex gap-1 mb-5"><span class="text-gold text-sm">★★★★★</span></div>
+        <p class="font-cormorant text-lg md:text-xl font-light italic text-dark/70 leading-relaxed mb-8">
+          "Fave is an absolute genius with hair. My knotless braids lasted 3 months and looked fresh till the last day. She's the only person I trust with my hair!"
+        </p>
+        <div class="flex items-center gap-3 pt-6 border-t border-dark/8">
+          <div class="w-10 h-10 rounded-full bg-gold/20 border border-gold/30 flex items-center justify-center font-cormorant text-gold font-light"><img src="1.png" alt=""></div>
+          <div>
+            <div class="text-sm font-dm font-medium text-dark">Adaeze O.</div>
+            <div class="text-xs text-dark/40 font-dm mt-0.5">Lagos Island</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-dark border border-gold/25 p-7 md:p-8 relative hover:border-gold/60 transition-all duration-500 reveal">
+        <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-gold text-dark text-[10px] tracking-widest uppercase px-4 py-1 font-dm font-medium whitespace-nowrap">Top Review</div>
+        <div class="flex gap-1 mb-5"><span class="text-gold text-sm">★★★★★</span></div>
+        <p class="font-cormorant text-lg md:text-xl font-light italic text-cream/80 leading-relaxed mb-8">
+          "I came in for a colour and left feeling like a whole new woman. Fave listened to exactly what I wanted and delivered beyond my expectations. Book her NOW!"
+        </p>
+        <div class="flex items-center gap-3 pt-6 border-t border-gold/15">
+          <div class="w-10 h-10 rounded-full bg-gold/20 border border-gold/40 flex items-center justify-center font-cormorant text-gold font-light"><img src="2.png" alt=""></div>
+          <div>
+            <div class="text-sm font-dm font-medium text-cream">Temi B.</div>
+            <div class="text-xs text-cream/35 font-dm mt-0.5">Lekki, Lagos</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white border border-dark/8 p-7 md:p-8 hover:border-gold/40 hover:shadow-lg transition-all duration-500 reveal">
+        <div class="flex gap-1 mb-5"><span class="text-gold text-sm">★★★★★</span></div>
+        <p class="font-cormorant text-lg md:text-xl font-light italic text-dark/70 leading-relaxed mb-8">
+          "The most relaxing salon experience I've ever had. My hair has never looked or felt this healthy. Fave Bliss is a hidden gem!"
+        </p>
+        <div class="flex items-center gap-3 pt-6 border-t border-dark/8">
+          <div class="w-10 h-10 rounded-full bg-gold/20 border border-gold/30 flex items-center justify-center font-cormorant text-gold font-light"><img src="3.png" alt=""></div>
+          <div>
+            <div class="text-sm font-dm font-medium text-dark">Chisom N.</div>
+            <div class="text-xs text-dark/40 font-dm mt-0.5">Victoria Island</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white border border-dark/8 p-7 md:p-8 hover:border-gold/40 hover:shadow-lg transition-all duration-500 reveal">
+        <div class="flex gap-1 mb-5"><span class="text-gold text-sm">★★★★★</span></div>
+        <p class="font-cormorant text-lg md:text-xl font-light italic text-dark/70 leading-relaxed mb-8">
+          "I flew in from Abuja just for Fave to do my bridal hair and it was 100% worth it. Every guest at my wedding complimented my hair. She's a true artist."
+        </p>
+        <div class="flex items-center gap-3 pt-6 border-t border-dark/8">
+          <div class="w-10 h-10 rounded-full bg-gold/20 border border-gold/30 flex items-center justify-center font-cormorant text-gold font-light"><img src="4.png" alt=""></div>
+          <div>
+            <div class="text-sm font-dm font-medium text-dark">Funmi A.</div>
+            <div class="text-xs text-dark/40 font-dm mt-0.5">Abuja</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white border border-dark/8 p-7 md:p-8 hover:border-gold/40 hover:shadow-lg transition-all duration-500 reveal">
+        <div class="flex gap-1 mb-5"><span class="text-gold text-sm">★★★★★</span></div>
+        <p class="font-cormorant text-lg md:text-xl font-light italic text-dark/70 leading-relaxed mb-8">
+          "Fave took my damaged relaxed hair and transformed it. The deep conditioning treatment changed everything. My hair is thriving! 10/10."
+        </p>
+        <div class="flex items-center gap-3 pt-6 border-t border-dark/8">
+          <div class="w-10 h-10 rounded-full bg-gold/20 border border-gold/30 flex items-center justify-center font-cormorant text-gold font-light"><img src="5.png" alt=""></div>
+          <div>
+            <div class="text-sm font-dm font-medium text-dark">Ngozi E.</div>
+            <div class="text-xs text-dark/40 font-dm mt-0.5">Ikeja, Lagos</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white border border-dark/8 p-7 md:p-8 hover:border-gold/40 hover:shadow-lg transition-all duration-500 reveal">
+        <div class="flex gap-1 mb-5"><span class="text-gold text-sm">★★★★★</span></div>
+        <p class="font-cormorant text-lg md:text-xl font-light italic text-dark/70 leading-relaxed mb-8">
+          "I've been going to Fave for 2 years and I won't go anywhere else. She knows my hair better than I do. Always on time, always flawless results."
+        </p>
+        <div class="flex items-center gap-3 pt-6 border-t border-dark/8">
+          <div class="w-10 h-10 rounded-full bg-gold/20 border border-gold/30 flex items-center justify-center font-cormorant text-gold font-light"><img src="6.png" alt=""></div>
+          <div>
+            <div class="text-sm font-dm font-medium text-dark">Blessing I.</div>
+            <div class="text-xs text-dark/40 font-dm mt-0.5">Surulere, Lagos</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== FAQ ===================== -->
+<section id="faq" class="bg-dark py-20 md:py-28 px-6 md:px-16">
+  <div class="max-w-3xl mx-auto">
+    <div class="text-center mb-12 md:mb-16 reveal">
+      <div class="flex items-center justify-center gap-3 mb-6">
+        <span class="block w-8 h-px bg-gold"></span>
+        <span class="text-xs tracking-widest uppercase text-gold">FAQ</span>
+        <span class="block w-8 h-px bg-gold"></span>
+      </div>
+      <h2 class="font-cormorant font-light text-4xl md:text-6xl text-cream leading-tight tracking-tight">
+        Got Questions?<br>
+        <em class="italic text-gold">We've Got Answers.</em>
+      </h2>
+    </div>
+
+    <div class="space-y-4">
+      <div class="faq-item border border-gold/15 overflow-hidden reveal">
+        <button onclick="toggleFaq(this)" class="w-full flex items-center justify-between px-6 py-5 text-left bg-transparent border-none cursor-pointer">
+          <span class="font-dm text-sm font-medium text-cream/80 pr-4">How far in advance should I book?</span>
+          <span class="faq-icon text-gold text-2xl font-light flex-shrink-0 transition-transform duration-300">+</span>
+        </button>
+        <div class="faq-answer hidden px-6 pb-5">
+          <p class="text-sm text-cream/45 font-dm font-light leading-relaxed">We recommend booking at least 3–5 days in advance, especially for weekends and braiding services. For bridal styles, please book at least 4 weeks ahead to secure your date.</p>
+        </div>
+      </div>
+
+      <div class="faq-item border border-gold/15 overflow-hidden reveal">
+        <button onclick="toggleFaq(this)" class="w-full flex items-center justify-between px-6 py-5 text-left bg-transparent border-none cursor-pointer">
+          <span class="font-dm text-sm font-medium text-cream/80 pr-4">Do I need to come with washed hair?</span>
+          <span class="faq-icon text-gold text-2xl font-light flex-shrink-0 transition-transform duration-300">+</span>
+        </button>
+        <div class="faq-answer hidden px-6 pb-5">
+          <p class="text-sm text-cream/45 font-dm font-light leading-relaxed">For most services, no — we'll handle the wash here. For braiding services, please come with freshly washed and stretched hair to ensure the best results and longevity.</p>
+        </div>
+      </div>
+
+      <div class="faq-item border border-gold/15 overflow-hidden reveal">
+        <button onclick="toggleFaq(this)" class="w-full flex items-center justify-between px-6 py-5 text-left bg-transparent border-none cursor-pointer">
+          <span class="font-dm text-sm font-medium text-cream/80 pr-4">How long do braids typically last?</span>
+          <span class="faq-icon text-gold text-2xl font-light flex-shrink-0 transition-transform duration-300">+</span>
+        </button>
+        <div class="faq-answer hidden px-6 pb-5">
+          <p class="text-sm text-cream/45 font-dm font-light leading-relaxed">With proper care, knotless braids and box braids can last 6–10 weeks. Passion twists typically last 4–6 weeks. We'll give you a full aftercare guide after your appointment.</p>
+        </div>
+      </div>
+
+      <div class="faq-item border border-gold/15 overflow-hidden reveal">
+        <button onclick="toggleFaq(this)" class="w-full flex items-center justify-between px-6 py-5 text-left bg-transparent border-none cursor-pointer">
+          <span class="font-dm text-sm font-medium text-cream/80 pr-4">What's your cancellation policy?</span>
+          <span class="faq-icon text-gold text-2xl font-light flex-shrink-0 transition-transform duration-300">+</span>
+        </button>
+        <div class="faq-answer hidden px-6 pb-5">
+          <p class="text-sm text-cream/45 font-dm font-light leading-relaxed">Please give us at least 24 hours notice if you need to cancel or reschedule. Same-day cancellations may be subject to a small fee.</p>
+        </div>
+      </div>
+
+      <div class="faq-item border border-gold/15 overflow-hidden reveal">
+        <button onclick="toggleFaq(this)" class="w-full flex items-center justify-between px-6 py-5 text-left bg-transparent border-none cursor-pointer">
+          <span class="font-dm text-sm font-medium text-cream/80 pr-4">Do you provide the hair extensions?</span>
+          <span class="faq-icon text-gold text-2xl font-light flex-shrink-0 transition-transform duration-300">+</span>
+        </button>
+        <div class="faq-answer hidden px-6 pb-5">
+          <p class="text-sm text-cream/45 font-dm font-light leading-relaxed">Yes! We provide all hair extensions needed for your service — the cost is included in the pricing. If you have a preferred brand, feel free to bring it along.</p>
+        </div>
+      </div>
+
+      <div class="faq-item border border-gold/15 overflow-hidden reveal">
+        <button onclick="toggleFaq(this)" class="w-full flex items-center justify-between px-6 py-5 text-left bg-transparent border-none cursor-pointer">
+          <span class="font-dm text-sm font-medium text-cream/80 pr-4">What payment methods do you accept?</span>
+          <span class="faq-icon text-gold text-2xl font-light flex-shrink-0 transition-transform duration-300">+</span>
+        </button>
+        <div class="faq-answer hidden px-6 pb-5">
+          <p class="text-sm text-cream/45 font-dm font-light leading-relaxed">We accept cash and all major bank transfers. A 50% deposit may be required for bridal and special occasion bookings.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== BOOKING / CONTACT ===================== -->
+<section id="contact" class="bg-dark py-20 md:py-28 px-6 md:px-16" style="background: #110e0b;">
+  <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20 items-start">
+
+    <!-- Info Side -->
+    <div class="reveal">
+      <div class="flex items-center gap-3 mb-8">
+        <span class="block w-8 h-px bg-gold"></span>
+        <span class="text-xs tracking-widest uppercase text-gold">Book an Appointment</span>
+      </div>
+      <h2 class="font-cormorant font-light text-4xl md:text-5xl text-cream leading-tight tracking-tight mb-6">
+        Let's Create Your<br>
+        <em class="italic text-gold">Perfect Look.</em>
+      </h2>
+      <div class="w-12 h-px bg-gold/40 mb-8"></div>
+      <p class="text-sm md:text-base text-cream/50 font-dm font-light leading-relaxed mb-12">
+        Fill in your details and your booking request will be sent directly to Fave on WhatsApp. She'll confirm your appointment within 24 hours.
+      </p>
+
+      <div class="space-y-6">
+        <div class="flex items-center gap-4">
+          <div class="w-10 h-10 rounded-full bg-gold/10 border border-gold/25 flex items-center justify-center flex-shrink-0">
+            <svg class="w-4 h-4" fill="none" stroke="#C9A96E" stroke-width="1.4" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.87a16 16 0 0 0 6.29 6.29l1.77-1.77a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div>
+            <div class="text-xs tracking-widest uppercase text-cream/30 font-dm mb-0.5">WhatsApp / Call</div>
+            <div class="text-sm text-cream/80 font-dm">+234 916 077 5381</div>
+          </div>
+        </div>
+        <div class="flex items-center gap-4">
+          <div class="w-10 h-10 rounded-full bg-gold/10 border border-gold/25 flex items-center justify-center flex-shrink-0">
+            <svg class="w-4 h-4" fill="none" stroke="#C9A96E" stroke-width="1.4" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <div class="text-xs tracking-widest uppercase text-cream/30 font-dm mb-0.5">Location</div>
+            <div class="text-sm text-cream/80 font-dm">Lagos, Nigeria · By Appointment</div>
+          </div>
+        </div>
+        <div class="flex items-center gap-4">
+          <div class="w-10 h-10 rounded-full bg-gold/10 border border-gold/25 flex items-center justify-center flex-shrink-0">
+            <svg class="w-4 h-4" fill="none" stroke="#C9A96E" stroke-width="1.4" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </div>
+          <div>
+            <div class="text-xs tracking-widest uppercase text-cream/30 font-dm mb-0.5">Working Hours</div>
+            <div class="text-sm text-cream/80 font-dm">Mon – Sat: 9am – 7pm</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-10 pt-8 border-t border-gold/15">
+        <div class="text-xs tracking-widest uppercase text-cream/30 font-dm mb-4">Follow Fave's Hair</div>
+        <div class="flex gap-3">
+          <a href="https://www.tiktok.com/@hairbyfave02?_r=1&_t=ZS-965BlvyOpTM" class="w-9 h-9 border border-gold/25 flex items-center justify-center hover:border-gold hover:bg-gold/10 transition-all duration-300">
+            <svg class="w-4 h-4" fill="none" stroke="#C9A96E" stroke-width="1.4" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="#C9A96E"/></svg>
+          </a>
+          <a href="#" class="w-9 h-9 border border-gold/25 flex items-center justify-center hover:border-gold hover:bg-gold/10 transition-all duration-300">
+            <svg class="w-4 h-4" fill="none" stroke="#C9A96E" stroke-width="1.4" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://wa.me/2349160775381" target="_blank" class="w-9 h-9 border border-gold/25 flex items-center justify-center hover:border-gold hover:bg-gold/10 transition-all duration-300">
+            <svg class="w-4 h-4" fill="none" stroke="#C9A96E" stroke-width="1.4" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Form Side -->
+    <div class="bg-dark border border-gold/15 p-7 md:p-10 reveal">
+      <h3 class="font-cormorant text-2xl font-light text-cream mb-8 tracking-tight">Request an Appointment</h3>
+
+      <div class="space-y-5">
+        <div>
+          <label class="block text-[10px] tracking-widest uppercase text-cream/40 font-dm mb-2">Full Name *</label>
+          <input type="text" id="client-name" placeholder="e.g. Amara Johnson"
+            class="w-full bg-transparent border border-gold/15 text-cream text-sm font-dm px-4 py-3 focus:outline-none focus:border-gold/50 placeholder-cream/20 transition-colors duration-200" style="background: rgba(255,255,255,0.03);">
+        </div>
+        <div>
+          <label class="block text-[10px] tracking-widest uppercase text-cream/40 font-dm mb-2">Phone Number *</label>
+          <input type="tel" id="client-phone" placeholder="e.g. 08012345678"
+            class="w-full bg-transparent border border-gold/15 text-cream text-sm font-dm px-4 py-3 focus:outline-none focus:border-gold/50 placeholder-cream/20 transition-colors duration-200" style="background: rgba(255,255,255,0.03);">
+        </div>
+        <div>
+          <label class="block text-[10px] tracking-widest uppercase text-cream/40 font-dm mb-2">Service *</label>
+          <select id="client-service" class="w-full bg-transparent border border-gold/15 text-cream text-sm font-dm px-4 py-3 focus:outline-none focus:border-gold/50 transition-colors duration-200 cursor-pointer" style="background: #1a1410;">
+            <option value="" disabled selected class="text-cream/20">Select a service...</option>
+            <option value="Knotless Braids">Knotless Braids</option>
+            <option value="Box Braids">Box Braids</option>
+            <option value="Passion Twists">Passion Twists</option>
+            <option value="Wash & Cut">Wash & Cut</option>
+            <option value="Blowout">Blowout</option>
+            <option value="Style & Set">Style & Set</option>
+            <option value="Full Colour">Full Colour</option>
+            <option value="Highlights">Highlights</option>
+            <option value="Deep Condition">Deep Condition</option>
+            <option value="Bridal Style">Bridal Style</option>
+          </select>
+        </div>
+        <div class="grid grid-cols-2 gap-4">
+          <div>
+            <label class="block text-[10px] tracking-widest uppercase text-cream/40 font-dm mb-2">Date *</label>
+            <input type="date" id="client-date"
+              class="w-full bg-transparent border border-gold/15 text-cream text-sm font-dm px-4 py-3 focus:outline-none focus:border-gold/50 transition-colors duration-200 cursor-pointer" style="background: #1a1410; color-scheme: dark;">
+          </div>
+          <div>
+            <label class="block text-[10px] tracking-widest uppercase text-cream/40 font-dm mb-2">Time *</label>
+            <select id="client-time" class="w-full bg-transparent border border-gold/15 text-cream text-sm font-dm px-4 py-3 focus:outline-none focus:border-gold/50 transition-colors duration-200 cursor-pointer" style="background: #1a1410;">
+              <option value="" disabled selected>Select time...</option>
+              <option>9:00 AM</option><option>10:00 AM</option><option>11:00 AM</option>
+              <option>12:00 PM</option><option>1:00 PM</option><option>2:00 PM</option>
+              <option>3:00 PM</option><option>4:00 PM</option><option>5:00 PM</option><option>6:00 PM</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label class="block text-[10px] tracking-widest uppercase text-cream/40 font-dm mb-2">Hair Length / Type</label>
+          <select id="client-hair" class="w-full bg-transparent border border-gold/15 text-cream text-sm font-dm px-4 py-3 focus:outline-none focus:border-gold/50 transition-colors duration-200 cursor-pointer" style="background: #1a1410;">
+            <option value="" disabled selected>Select hair type...</option>
+            <option>Short (above shoulders)</option>
+            <option>Medium (shoulder length)</option>
+            <option>Long (below shoulders)</option>
+            <option>Natural / 4C</option>
+            <option>Relaxed</option>
+            <option>Transitioning</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-[10px] tracking-widest uppercase text-cream/40 font-dm mb-2">Additional Notes</label>
+          <textarea id="client-notes" rows="3" placeholder="Any extra details, inspo description, allergies, etc."
+            class="w-full bg-transparent border border-gold/15 text-cream text-sm font-dm px-4 py-3 focus:outline-none focus:border-gold/50 placeholder-cream/20 transition-colors duration-200 resize-none" style="background: rgba(255,255,255,0.03);"></textarea>
+        </div>
+        <button onclick="sendToWhatsApp()"
+          class="w-full bg-gold text-dark text-xs tracking-widest uppercase py-4 font-dm font-medium hover:bg-gold-light transition-all duration-300 cursor-pointer border-none mt-2">
+          Send Booking Request via WhatsApp
+        </button>
+        <p class="text-[10px] text-cream/25 font-dm text-center leading-relaxed">
+          Clicking above opens WhatsApp with your booking details pre-filled. Fave will confirm within 24 hours.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="py-10 px-6 md:px-16 border-t border-gold/10" style="background: #0d0b08;">
+  <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+    <div class="font-cormorant text-xl font-light tracking-widest text-gold">
+      Fave <span class="italic text-cream/60">Bliss</span>
+    </div>
+    <div class="text-xs tracking-widest uppercase text-cream/20 font-dm">
+      © 2024 Fave Bliss · All Rights Reserved
+    </div>
+    <div class="font-cormorant italic text-cream/20 text-sm">
+      Lagos, Nigeria
+    </div>
+  </div>
+</footer>
+
+
+<!-- ===================== ALL SCRIPTS ===================== -->
+<script>
+
+
+
+  // ── Mobile Menu ──
+  function toggleMenu() {
+    const menu = document.getElementById('mobile-menu');
+    menu.classList.toggle('open');
+  }
+
+  // ── Smooth Scroll ──
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+
+  // ── Gallery Filter ──
+  function filterGallery(category, btn) {
+    document.querySelectorAll('.filter-btn').forEach(b => {
+      b.classList.remove('bg-gold', 'text-dark', 'border-gold');
+      b.classList.add('border-gold/30', 'text-gold/60', 'bg-transparent');
+    });
+    btn.classList.add('bg-gold', 'text-dark', 'border-gold');
+    btn.classList.remove('border-gold/30', 'text-gold/60', 'bg-transparent');
+    document.querySelectorAll('.gallery-item').forEach(item => {
+      item.style.display = (category === 'all' || item.dataset.category === category) ? 'block' : 'none';
+    });
+  }
+
+  // ── FAQ Accordion ──
+  function toggleFaq(btn) {
+    const item = btn.closest('.faq-item');
+    const answer = item.querySelector('.faq-answer');
+    const icon = item.querySelector('.faq-icon');
+    const isOpen = !answer.classList.contains('hidden');
+    document.querySelectorAll('.faq-item').forEach(f => {
+      f.querySelector('.faq-answer').classList.add('hidden');
+      f.querySelector('.faq-icon').textContent = '+';
+      f.style.borderColor = 'rgba(201,169,110,0.15)';
+    });
+    if (!isOpen) {
+      answer.classList.remove('hidden');
+      icon.textContent = '×';
+      item.style.borderColor = 'rgba(201,169,110,0.45)';
+    }
+  }
+
+  // ── Scroll Reveal ──
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.opacity = '1';
+        entry.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, { threshold: 0.08 });
+
+  document.querySelectorAll('.reveal').forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(28px)';
+    el.style.transition = 'opacity 0.7s ease, transform 0.7s ease';
+    observer.observe(el);
+  });
+
+  // ── Active Nav on Scroll ──
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-link');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => {
+      if (window.scrollY >= s.offsetTop - 120) current = s.getAttribute('id');
+    });
+    navLinks.forEach(link => {
+      link.style.color = '';
+      link.style.opacity = '0.7';
+      if (link.getAttribute('href') === `#${current}`) {
+        link.style.color = '#C9A96E';
+        link.style.opacity = '1';
+      }
+    });
+  });
+
+  // ── WhatsApp Booking ──
+  function sendToWhatsApp() {
+    const name    = document.getElementById('client-name').value.trim();
+    const phone   = document.getElementById('client-phone').value.trim();
+    const service = document.getElementById('client-service').value;
+    const date    = document.getElementById('client-date').value;
+    const time    = document.getElementById('client-time').value;
+    const hair    = document.getElementById('client-hair').value;
+    const notes   = document.getElementById('client-notes').value.trim();
+
+    if (!name || !phone || !service || !date || !time) {
+      alert('Please fill in all required fields (marked with *)');
+      return;
+    }
+
+    const formattedDate = new Date(date).toLocaleDateString('en-NG', {
+      weekday: 'long', year: 'numeric', month: 'long', day: 'numeric'
+    });
+
+    const message =
+`Hello Fave! 👋 I'd like to book an appointment at Fave Bliss.
+
+*📋 Booking Details*
+——————————————
+👤 *Name:* ${name}
+📞 *Phone:* ${phone}
+💇‍♀️ *Service:* ${service}
+📅 *Date:* ${formattedDate}
+⏰ *Time:* ${time}
+🌿 *Hair Type:* ${hair || 'Not specified'}
+📝 *Notes:* ${notes || 'None'}
+——————————————
+
+Please confirm my appointment. Thank you! 🙏`;
+
+    window.open(`https://wa.me/2349160775381?text=${encodeURIComponent(message)}`, '_blank');
+  }
+</script>
+
+<script>
+window.addEventListener("load", function () {
+  const loader = document.getElementById("loader");
+
+  // Keep loader for 6 seconds
+  setTimeout(() => {
+    loader.style.opacity = "0";
+    loader.style.transition = "opacity 0.8s ease";
+  }, 6000);
+
+  setTimeout(() => {
+    loader.style.display = "none";
+  }, 6800);
+});
+</script>
+
+</body>
+</html>
